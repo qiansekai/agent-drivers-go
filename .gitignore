@@ -1,0 +1,7 @@
+*.exe
+server.out.log
+server.err.log
+driver.log
+server.pid
+*.exe.*
+PLAN.md
